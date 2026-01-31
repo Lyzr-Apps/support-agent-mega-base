@@ -1,0 +1,27 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "697e952bd36f070193f5de7f",
+  "test_message": "How can I reset my password?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-31T23:51:02.767987",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "Hi there! I'd be happy to help you with your password reset. While the specific password reset steps aren't detailed in the resources I currently have, the most common approach is to look for a 'Forgot Password?' or 'Reset Password' link on the login page. Clicking this will usually send a reset link to your registered email address, allowing you to create a new password. If you\u2019re having trouble or can\u2019t find the reset option, please let me know what platform or service you\u2019re referring to, and I can guide you further!",
+      "sources": [],
+      "confidence": 0.7,
+      "follow_up_suggestions": [
+        "Where can I find the password reset link?",
+        "What should I do if I don\u2019t receive the reset email?",
+        "How can I update my email address for account recovery?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-14T14:37:19Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"Hi there! I'd be happy to help you with your password reset. While the specific password reset steps aren't detailed in the resources I currently have, the most common approach is to look for a 'Forgot Password?' or 'Reset Password' link on the login page. Clicking this will usually send a reset link to your registered email address, allowing you to create a new password. If you\u2019re having trouble or can\u2019t find the reset option, please let me know what platform or service you\u2019re referring to, and I can guide you further!\",\n    \"sources\": [],\n    \"confidence\": 0.7,\n    \"follow_up_suggestions\": [\n      \"Where can I find the password reset link?\",\n      \"What should I do if I don\u2019t receive the reset email?\",\n      \"How can I update my email address for account recovery?\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Support Agent\",\n    \"timestamp\": \"2024-06-14T14:37:19Z\"\n  }\n}"
+}

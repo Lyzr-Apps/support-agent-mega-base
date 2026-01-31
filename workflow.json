@@ -1,0 +1,102 @@
+{
+  "workflow": {
+    "name": "Customer Support AI Assistant",
+    "description": "Single-agent customer support system with knowledge base integration for answering customer queries",
+    "nodes": [
+      {
+        "id": "user_input",
+        "type": "Input",
+        "label": "Customer Query",
+        "nodeCategory": "input",
+        "position": {
+          "x": 100,
+          "y": 200
+        }
+      },
+      {
+        "id": "support_agent",
+        "type": "Agent",
+        "label": "Customer Support Agent",
+        "nodeCategory": "agent",
+        "position": {
+          "x": 400,
+          "y": 200
+        },
+        "data": {
+          "agent_id": "697e952bd36f070193f5de7f",
+          "agent_name": "Customer Support Agent",
+          "description": "Answers customer queries by searching website knowledge base",
+          "has_knowledge_base": true,
+          "rag_id": "697e951847177de38546db3e"
+        }
+      },
+      {
+        "id": "response_output",
+        "type": "Output",
+        "label": "Support Response",
+        "nodeCategory": "end",
+        "position": {
+          "x": 700,
+          "y": 200
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge_1",
+        "source": "user_input",
+        "target": "support_agent"
+      },
+      {
+        "id": "edge_2",
+        "source": "support_agent",
+        "target": "response_output"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "697e952bd36f070193f5de7f",
+      "name": "Customer Support Agent",
+      "type": "single",
+      "description": "Answers customer queries by searching website knowledge base, maintains conversation context, provides accurate and helpful responses in a friendly professional tone",
+      "role": "Customer Support Specialist",
+      "goal": "Provide accurate, helpful, and friendly customer support by leveraging the website knowledge base to answer queries while maintaining conversation context",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "features": {
+        "knowledge_base": {
+          "enabled": true,
+          "rag_id": "697e951847177de38546db3e",
+          "rag_name": "customersupportknowledgebaseru1x",
+          "description": "Customer Support Knowledge Base - Website content and documentation"
+        },
+        "memory": {
+          "enabled": true,
+          "max_messages": 10
+        }
+      },
+      "trigger": "Send button in Chat Interface",
+      "response_schema": "response_schemas/customer_support_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "697e951847177de38546db3e",
+      "rag_name": "customersupportknowledgebaseru1x",
+      "name": "Customer Support Knowledge Base",
+      "description": "Website content and documentation for answering customer support queries",
+      "status": "active",
+      "ingestion_ready": true
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-01-31T00:00:00Z",
+    "pattern": "single_agent_with_kb",
+    "total_agents": 1,
+    "has_knowledge_base": true,
+    "status": "ready_for_testing"
+  }
+}

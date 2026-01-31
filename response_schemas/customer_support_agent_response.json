@@ -1,0 +1,60 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "697e952bd36f070193f5de7f",
+  "agent_purpose": "assistant",
+  "description": "Customer support assistant that provides helpful answers with confidence scores and follow-up suggestions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "follow_up_suggestions": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "Hello! I'd be happy to help you with a sample response. Here\u2019s how I typically assist customers: I always start with a warm greeting, listen to your question, and search our knowledge base for the best, most relevant answer. After providing the information, I also suggest helpful follow-up questions so you can get the most out of our support. Is there a specific topic or issue you'd like assistance with today?",
+      "sources": [],
+      "confidence": 0.95,
+      "follow_up_suggestions": [
+        "How do I get started with your platform?",
+        "Can you give me examples of automation use cases?",
+        "What are the benefits of HR automation?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-13T09:26:41Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-31T23:51:15.420740",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "Hello! I'd be happy to help you with a sample response. Here\u2019s how I typically assist customers: I always start with a warm greeting, listen to your question, and search our knowledge base for the best, most relevant answer. After providing the information, I also suggest helpful follow-up questions so you can get the most out of our support. Is there a specific topic or issue you'd like assistance with today?",
+      "sources": [],
+      "confidence": 0.95,
+      "follow_up_suggestions": [
+        "How do I get started with your platform?",
+        "Can you give me examples of automation use cases?",
+        "What are the benefits of HR automation?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-13T09:26:41Z"
+    }
+  }
+}
